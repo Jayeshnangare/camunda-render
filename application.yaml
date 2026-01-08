@@ -1,0 +1,11 @@
+camunda:
+  bpm:
+    admin-user:
+      id: admin
+      password: Admin@123
+    history-level: full
+    authorization:
+      enabled: true
+
+server:
+  port: 8080
