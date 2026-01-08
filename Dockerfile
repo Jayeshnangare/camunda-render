@@ -1,0 +1,6 @@
+FROM camunda/camunda-bpm-platform:run-latest
+
+ENV CAMUNDA_BPM_RUN_PORT=8080
+ENV CAMUNDA_BPM_RUN_AUTH_ENABLED=true
+
+EXPOSE 8080
